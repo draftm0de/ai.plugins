@@ -50,8 +50,8 @@
       "local_hash": "e289c268468e33ec2d06a8340316a4e1d3a016bc165b5abeeb550e97bab910b3"
     },
     "scripts/plugin_payload.py": {
-      "source_hash": "dcfae767d3c354e8320feb84142e7c9f1a06adeb951ee271e8c312f2c9599ec1",
-      "local_hash": "dcfae767d3c354e8320feb84142e7c9f1a06adeb951ee271e8c312f2c9599ec1"
+      "source_hash": "b2c381f272f2f21bff43063196225bc75b428b7b93393c88f2a177b2148043aa",
+      "local_hash": "b2c381f272f2f21bff43063196225bc75b428b7b93393c88f2a177b2148043aa"
     },
     "scripts/run_tests.py": {
       "source_hash": "210e1c86b5c90ce9770fc2f1bc5df1724315187a8b3c0999cf01e9db79e5f96d",
@@ -74,24 +74,24 @@
       "local_hash": "faa7935a0f0c0e2ba235482612dbbde0bbd8c0ab77f845f255299e9ea6b3d7b1"
     },
     "scripts/verify/structure.py": {
-      "source_hash": "8b3bf773ff392b02545df1bc1bc908470eef07f56009e458ae35d0aea2801841",
-      "local_hash": "8b3bf773ff392b02545df1bc1bc908470eef07f56009e458ae35d0aea2801841"
+      "source_hash": "9975841a9daf948e0c6b0de96be311e7754b11a7bca3d0af55b64ca2b280d20c",
+      "local_hash": "9975841a9daf948e0c6b0de96be311e7754b11a7bca3d0af55b64ca2b280d20c"
     },
     "tests/README.md": {
       "source_hash": "94b486e08d21e6c06e3e789fb46379b12e1ea83cbb5065b06ccfd9dc0396d5d1",
       "local_hash": "94b486e08d21e6c06e3e789fb46379b12e1ea83cbb5065b06ccfd9dc0396d5d1"
     },
     "tests/contracts/test_local_plugins.py": {
-      "source_hash": "e6cb9786c61a7b9f4b488845bb38cdc1d697d50de4aedda4a975d99f4aaecdc6",
-      "local_hash": "e6cb9786c61a7b9f4b488845bb38cdc1d697d50de4aedda4a975d99f4aaecdc6"
+      "source_hash": "c616f4ed3082cdc17de9a207cb79b13b35dbcc634fb70aee4c3fa8bb7170f940",
+      "local_hash": "c616f4ed3082cdc17de9a207cb79b13b35dbcc634fb70aee4c3fa8bb7170f940"
     },
     "tests/contracts/test_marketplace_catalogs.py": {
       "source_hash": "1677a4be32fb4473dfd6c5cce77afa08aeb0508c3ca07e992276fbfd30fcd318",
       "local_hash": "1677a4be32fb4473dfd6c5cce77afa08aeb0508c3ca07e992276fbfd30fcd318"
     },
     "tests/contracts/test_plugin_payload.py": {
-      "source_hash": "f977bbff456bde97d023baefa3279766451be40f43e51831844b4c88e613ff41",
-      "local_hash": "f977bbff456bde97d023baefa3279766451be40f43e51831844b4c88e613ff41"
+      "source_hash": "c3de3e9e4780f32a6eba947cc6d0c54dcd825d5278a52061bf6cc97acf00f103",
+      "local_hash": "c3de3e9e4780f32a6eba947cc6d0c54dcd825d5278a52061bf6cc97acf00f103"
     },
     "tests/contracts/test_run_tests.py": {
       "source_hash": "82e098ba8e638adcce487ba9ad187681684b69a92bdd649a9c288855825873ea",
