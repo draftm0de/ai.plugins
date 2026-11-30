@@ -20,4 +20,4 @@ With it you create, develop and maintain plugins and marketplaces in one standar
 
 With it you build your whole website or take over an existing one, design it, adjust it, view it locally and publish it. Checks for SEO (being found by search engines) and accessibility show you what to improve; only what you approve gets implemented.
 
-📖 [Website Manager – More](https://github.com/draftm0de/ai.plugin.website/blob/main/README.en.md)
+📖 [Website Manager – More](https://github.com/draftm0de/ai.plugin.website-manager/blob/main/README.en.md)

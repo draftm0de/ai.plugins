@@ -20,7 +20,7 @@
       "name": "website-manager",
       "source": {
         "source": "url",
-        "url": "https://github.com/draftm0de/ai.plugin.website.git"
+        "url": "https://github.com/draftm0de/ai.plugin.website-manager.git"
       },
       "policy": {
         "installation": "AVAILABLE",
