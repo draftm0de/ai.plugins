@@ -15,3 +15,9 @@ Dieser Marketplace listet die Plugins von draftmode für Claude und Codex. Du f�
 Damit erstellst, entwickelst und wartest du Plugins und Marketplaces auf eine einheitliche Art. Eigene Skills führen dich durch Einrichtung, Dokumentation, Änderungen und Prüfung.
 
 📖 [Plugin Manager – Mehr dazu](https://github.com/draftm0de/ai.plugin.plugin-manager#readme)
+
+### Website Manager
+
+Damit baust du deine gesamte Website auf oder übernimmst eine bestehende, gestaltest sie, passt sie an, siehst sie lokal an und veröffentlichst sie. Prüfungen auf SEO (Auffindbarkeit in Suchmaschinen) und Barrierefreiheit zeigen dir, was zu verbessern ist; umgesetzt wird nur, was du freigibst.
+
+📖 [Website Manager – Mehr dazu](https://github.com/draftm0de/ai.plugin.website#readme)
