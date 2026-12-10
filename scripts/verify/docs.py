@@ -10,6 +10,10 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 
+# where a repository keeps its documentation; the page ids stay relative to "docs/"
+DOCS = ".plugins/plugin-manager/docs"
+
+
 def strict_json(text):
     """Reject ambiguous or non-round-trippable JSON before planning writes."""
     def unique(pairs):
@@ -120,7 +124,7 @@ def repository_address(url):
 
 
 def read_manifest(root):
-    path = root / 'docs/documentation.json'
+    path = root / DOCS / 'documentation.json'
     if not path.exists() and not path.is_symlink():
         return None
     if path.is_symlink():
@@ -154,10 +158,10 @@ def language_policy(root, languages=None, default_language=None):
             raise ValueError('default_language requires languages')
         if saved:
             return check_policy(saved)
-        raise ValueError('Choose documentation languages for this repository; use --languages or docs/documentation.json documentation settings')
+        raise ValueError('Choose documentation languages for this repository; use --languages or .plugins/plugin-manager/docs/documentation.json documentation settings')
     requested = check_policy({'languages': list(languages), 'default_language': default_language or (languages[0] if languages else None)})
     if saved and saved != requested:
-        raise ValueError('Language selection conflicts with docs/documentation.json; review the repository policy first')
+        raise ValueError('Language selection conflicts with .plugins/plugin-manager/docs/documentation.json; review the repository policy first')
     return requested
 
 
@@ -168,7 +172,7 @@ def page_layout(policy, kind='plugin'):
         language = 'en' if template == 'README.en.md' or template.startswith('docs/en/') else 'de'
         if language not in policy['languages']:
             continue
-        name = ('README.md' if language == default else f'README.{language}.md') if template.startswith('README') else template
+        name = ('README.md' if language == default else f'README.{language}.md') if template.startswith('README') else DOCS + template.removeprefix('docs')
         pages[name] = (template, headings, language)
     return pages
 
@@ -216,7 +220,7 @@ def feature_errors(name, prose, skills, language):
         text = entries.get(':' + skill)
         if text is None:
             continue
-        if f'](docs/{language}/skills/{skill}.md)' not in text:
+        if f']({DOCS}/{language}/skills/{skill}.md)' not in text:
             errors.append(f'{name}: the feature :{skill} needs a link to docs/{language}/skills/{skill}.md')
         lines = [line for line in text.split('\n') if line.strip() and not re.fullmatch(r'\W*\[[^\]]*\]\([^)]*\)\s*', line)]
         length = len(' '.join(line.strip() for line in lines))
@@ -281,16 +285,16 @@ def validate(output):
     skills = [skill_name(p) for p in sorted((root / 'skills').glob('*/SKILL.md'))] if kind == 'plugin' else []
     for language in policy['languages'] if kind == 'plugin' else ():  # one subpage per skill
         for skill in skills:
-            pages[f'docs/{language}/skills/{skill}.md'] = (None, list(SECTION_LABELS[language]), language)
-        for extra in sorted((root / 'docs' / language / 'skills').glob('*.md')):
+            pages[f'{DOCS}/{language}/skills/{skill}.md'] = (None, list(SECTION_LABELS[language]), language)
+        for extra in sorted((root / DOCS / language / 'skills').glob('*.md')):
             if skills and extra.stem not in skills:
-                errors.append(f'docs/{language}/skills/{extra.name}: no skill of the plugin has this name')
+                errors.append(f'{DOCS}/{language}/skills/{extra.name}: no skill of the plugin has this name')
     listed = bool(skills)  # documentation written outside the repository has no skills/ to compare with
     for language in policy['languages']:
         for former in FORMER_PAGES + (('plugins.md', 'files.md') if kind == 'marketplace' else ()):
-            if (root / 'docs' / language / former).is_file():
-                errors.append(f'docs/{language}/{former}: page of the former structure; remove it (nothing is converted)')
-    for name, (_, required, language) in pages.items():
+            if (root / DOCS / language / former).is_file():
+                errors.append(f'{DOCS}/{language}/{former}: page of the former structure; remove it (nothing is converted)')
+    for name, (template, required, language) in pages.items():
         path = safe_target(root, name)
         if not path.is_file():
             errors.append(f'{name}: missing page')
@@ -305,8 +309,8 @@ def validate(output):
         headings = re.findall(r'^## (.+)$', prose, re.MULTILINE)
         if name.startswith('README'):  # the start page may carry an icon before a heading
             headings = [re.sub(r'^[^\w]+', '', heading) for heading in headings]
-        if name in EXACT_HEADINGS[kind]:
-            if re.findall(r'^#{1,3} .+$', prose, re.MULTILINE) != EXACT_HEADINGS[kind][name]:
+        if template in EXACT_HEADINGS[kind]:
+            if re.findall(r'^#{1,3} .+$', prose, re.MULTILINE) != EXACT_HEADINGS[kind][template]:
                 errors.append(f'{name}: the headings must be exactly those of the generated page; run /plugin-manager:docs (in Codex: $plugin-manager:docs)')
         elif name.endswith('/skills.md') and listed:  # generated: title, section and one entry per skill, one to one
             expected = ['# 🛠 Skills', '## 📖 Skills'] + ['### ' + skill for skill in skills]
@@ -330,7 +334,7 @@ def validate(output):
             if name.startswith('README'):
                 counterpart = 'README.md' if other == policy['default_language'] else f'README.{other}.md'
             else:
-                tail = name.split('/', 2)[2]  # below docs/<language>/
+                tail = name.removeprefix(DOCS + "/").split("/", 1)[1]  # below <language>/
                 counterpart = '../' * (tail.count('/') + 1) + other + '/' + tail
             if f']({counterpart})' not in prose:
                 errors.append(f'{name}: missing language counterpart link')
@@ -364,7 +368,7 @@ def check(source):
     """R37: findings are warnings, never a failure: whether the documentation is written is the developer's decision.
     Without docs/documentation.json no language is selected yet: nothing is checked, and the result says so."""
     root = Path(source).expanduser().resolve()
-    manifest = root / 'docs/documentation.json'
+    manifest = root / DOCS / 'documentation.json'
     if not manifest.exists() and not manifest.is_symlink():
         return {'valid': True, 'check': 'docs', 'documentation': 'not_created', 'warnings': []}
     try:

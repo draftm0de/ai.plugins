@@ -10,8 +10,8 @@ from common import kind_of, outcome, strict_json
 
 
 # The managed standard files of each kind, what the managed AGENTS.md must name, and the files that never copy them.
-STANDARDS = {'plugin': (tuple('docs/standards/' + n + '.md' for n in ('coding', 'messages', 'testing', 'skills')),
-                        'docs/standards', ('SCOPE.md', 'CUSTOM.AGENTS.md')),
+STANDARDS = {'plugin': (tuple('.plugins/plugin-manager/docs/standards/' + n + '.md' for n in ('coding', 'messages', 'testing', 'skills')),
+                        '.plugins/plugin-manager/docs/standards', ('SCOPE.md', 'CUSTOM.AGENTS.md')),
              'marketplace': (('SCOPE.md',), 'SCOPE.md', ('CUSTOM.AGENTS.md',))}  # R41: its scope is its standard
 
 

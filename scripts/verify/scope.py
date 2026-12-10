@@ -127,7 +127,7 @@ def scope_review(root):
     if legacy_tests:
         finding('legacy_test_layout', 'tests/regression', 1, 'Separate regression directory.',
                 'Regressions belong to their test type.', 'Classify these tests under unit, integration, contracts, behavior or native; preserve every test.')
-    for relative in ('AGENTS.md', 'docs/architecture.md'):
+    for relative in ('AGENTS.md', '.plugins/plugin-manager/docs/architecture.md'):
         try:
             read_text(relative)
         except (OSError, ValueError, UnicodeError) as exc:

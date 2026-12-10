@@ -6,8 +6,8 @@
       "local_hash": "ab10a1dea4c52ee790cb43dc3c2cacae92c6211f4858b80051178a4ccb51ecf7"
     },
     "AGENTS.md": {
-      "source_hash": "959056d4e31df3022dfde254c82bada637ada0c149a303b8785dbf2a463bfe2b",
-      "local_hash": "959056d4e31df3022dfde254c82bada637ada0c149a303b8785dbf2a463bfe2b"
+      "source_hash": "2007c33bb7a77534c42a95bf1724df13adbe20706d56e89b05ae20f528cd71bc",
+      "local_hash": "2007c33bb7a77534c42a95bf1724df13adbe20706d56e89b05ae20f528cd71bc"
     },
     "CLAUDE.md": {
       "source_hash": "d50241a8f54f9b9dc16bcc0c741754b2f3b9017c0dd4e9358068c74f6a31a638",
@@ -21,23 +21,23 @@
       "source_hash": "aa5615c7c86317ef590fcef1c9862d81e91edc6da3d246c2764938ca46cb13ba",
       "local_hash": "aa5615c7c86317ef590fcef1c9862d81e91edc6da3d246c2764938ca46cb13ba"
     },
-    "docs/de/concepts.md": {
-      "source_hash": "18aafd74ae5f1cdb4b7a841886b89ab20ea3850e9f0bfebc61274cd9042083a0",
-      "local_hash": "18aafd74ae5f1cdb4b7a841886b89ab20ea3850e9f0bfebc61274cd9042083a0"
+    ".plugins/plugin-manager/docs/de/concepts.md": {
+      "source_hash": "759cf85893b38bed2f0b911b928bebca25c088091ec54af61f9d65efe9001b29",
+      "local_hash": "759cf85893b38bed2f0b911b928bebca25c088091ec54af61f9d65efe9001b29"
     },
-    "docs/de/development.md": {
-      "source_hash": "b1daade413ba76856a84f591d96b063f422989af6509c7ee2d2a7327ba2096ac",
-      "local_hash": "b1daade413ba76856a84f591d96b063f422989af6509c7ee2d2a7327ba2096ac"
+    ".plugins/plugin-manager/docs/de/development.md": {
+      "source_hash": "83e4240a97f85366c97c3f5520aa48993a560de1623d9f8a5f183afda4d5d84b",
+      "local_hash": "83e4240a97f85366c97c3f5520aa48993a560de1623d9f8a5f183afda4d5d84b"
     },
-    "docs/en/concepts.md": {
-      "source_hash": "7f3bf83a8cc3310ce62c3bd9252c831e6fb60d87925e13b987737f802b18faa8",
-      "local_hash": "7f3bf83a8cc3310ce62c3bd9252c831e6fb60d87925e13b987737f802b18faa8"
+    ".plugins/plugin-manager/docs/en/concepts.md": {
+      "source_hash": "0f7e0796536a8c4d78c52b1a4ee4347ee327b921227188789f21de04375f1b37",
+      "local_hash": "0f7e0796536a8c4d78c52b1a4ee4347ee327b921227188789f21de04375f1b37"
     },
-    "docs/en/development.md": {
-      "source_hash": "82d0bd1429dc3afe5f4b206f41ccd3dc54fcaea5062c2bdb18ac8de949533345",
-      "local_hash": "82d0bd1429dc3afe5f4b206f41ccd3dc54fcaea5062c2bdb18ac8de949533345"
+    ".plugins/plugin-manager/docs/en/development.md": {
+      "source_hash": "412dd95c8e6db1348bc3067d161be804da5b768aabcefe70923e98cc891e37c5",
+      "local_hash": "412dd95c8e6db1348bc3067d161be804da5b768aabcefe70923e98cc891e37c5"
     },
-    "docs/prerequisites.md": {
+    ".plugins/plugin-manager/docs/prerequisites.md": {
       "source_hash": "6badbb949b3ff5b22c8c07ea593e80da2002caf68a0996b1427bcc456f632d43",
       "local_hash": "6badbb949b3ff5b22c8c07ea593e80da2002caf68a0996b1427bcc456f632d43"
     },
@@ -62,16 +62,16 @@
       "local_hash": "e58a1f82664c114093a5723a6d7face9a7140e4b3344784c551bb7e0873b1873"
     },
     "scripts/verify/docs.py": {
-      "source_hash": "82aaa3c5b21ee2adadf601fc3700847e683837d37eaf40c0977fa9f7c70409d8",
-      "local_hash": "82aaa3c5b21ee2adadf601fc3700847e683837d37eaf40c0977fa9f7c70409d8"
+      "source_hash": "0dc0c25a34de3f951d3f4a111235c352e00bc75fecab4a83ad615945d17c061f",
+      "local_hash": "0dc0c25a34de3f951d3f4a111235c352e00bc75fecab4a83ad615945d17c061f"
     },
     "scripts/verify/scope.py": {
-      "source_hash": "7df7a7392b84a466f966ef7e6ff5076c507aa3ccc2e0b446a62de65e14aa4333",
-      "local_hash": "7df7a7392b84a466f966ef7e6ff5076c507aa3ccc2e0b446a62de65e14aa4333"
+      "source_hash": "bc10ad483c211a6c9a17730d3bb3f7155fad0c7affbf1aa6b315a99f0cb2d03c",
+      "local_hash": "bc10ad483c211a6c9a17730d3bb3f7155fad0c7affbf1aa6b315a99f0cb2d03c"
     },
     "scripts/verify/standards.py": {
-      "source_hash": "faa7935a0f0c0e2ba235482612dbbde0bbd8c0ab77f845f255299e9ea6b3d7b1",
-      "local_hash": "faa7935a0f0c0e2ba235482612dbbde0bbd8c0ab77f845f255299e9ea6b3d7b1"
+      "source_hash": "2957da1c9d93d089ee8284ed7549c228c258b613e738d3754b65ffdc013d8543",
+      "local_hash": "2957da1c9d93d089ee8284ed7549c228c258b613e738d3754b65ffdc013d8543"
     },
     "scripts/verify/structure.py": {
       "source_hash": "9975841a9daf948e0c6b0de96be311e7754b11a7bca3d0af55b64ca2b280d20c",

@@ -4,9 +4,9 @@
 
 <img src="assets/icon.png" alt="draftmode.io" width="48">
 
-[Start](README.md) · [Installation](docs/de/installation.md) · [Begriffe](docs/de/concepts.md) · [Entwicklung](docs/de/development.md)
+[Start](README.md) · [Installation](.plugins/plugin-manager/docs/de/installation.md) · [Begriffe](.plugins/plugin-manager/docs/de/concepts.md) · [Entwicklung](.plugins/plugin-manager/docs/de/development.md)
 
-Dieser Marketplace listet die Plugins von draftmode für Claude und Codex. Du fügst ihn einmal hinzu und installierst daraus, was du brauchst; wie das geht, steht unter [Installation](docs/de/installation.md).
+Dieser Marketplace listet die Plugins von draftmode für Claude und Codex. Du fügst ihn einmal hinzu und installierst daraus, was du brauchst; wie das geht, steht unter [Installation](.plugins/plugin-manager/docs/de/installation.md).
 
 ## 📦 Plugins
 

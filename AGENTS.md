@@ -5,7 +5,7 @@ Write your marketplace's own instructions in CUSTOM.AGENTS.md.
 
 # Development rules
 
-Read SCOPE.md and docs/architecture.md before changing anything. Clarify missing or contradictory
+Read SCOPE.md and .plugins/plugin-manager/docs/architecture.md before changing anything. Clarify missing or contradictory
 requirements; never infer them from existing files. Preserve unrelated edits.
 
 Use verify for read-only checks and its explicit --review mode for scope/source review. Do not execute target
