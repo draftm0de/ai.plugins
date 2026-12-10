@@ -152,9 +152,9 @@ def local_configuration(root, kind):
     """Optional checkout availability is independent of published structure validity."""
     findings = []
     try:
-        # A plugin keeps the path of its one marketplace in the ignored .project/plugins/plugin-manager/local.json,
+        # A plugin keeps the path of its one marketplace in the ignored .plugins/plugin-manager/local.json,
         # a marketplace the checkouts of its plugins in .local/marketplace.json.
-        local_file = '.project/plugins/plugin-manager/local.json' if kind == 'plugin' else '.local/marketplace.json'
+        local_file = '.plugins/plugin-manager/local.json' if kind == 'plugin' else '.local/marketplace.json'
         local_path = safe(root, local_file)
         if not local_path.is_file():
             return {'status': 'unavailable', 'complete': False, 'findings': ['No local marketplace configuration (expected on a fresh clone)']}
