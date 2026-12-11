@@ -112,15 +112,20 @@ def configuration(root=None):
 
 
 # Dot-named files that skeleton templates legitimately need. Exact names, files only,
-# and only below a `templates` folder of a skill, plus the workflow folder of a template;
-# every other dot path stays excluded.
+# and only below a `templates` folder of a skill, plus the workflow folder of a template
+# and the `.plugins` folder a template delivers; every other dot path stays excluded.
 TEMPLATE_DOT_FILES = frozenset({'.gitignore.tpl', '.gitkeep'})
+TEMPLATE_KINDS = ('seed', 'sync', 'section')
 
 
 def allowed_resource(destination, relative, part):
     parts = relative.parts
     if destination != 'skills' or 'templates' not in parts[:-1]:
         return False
+    if part == '.plugins':  # only <skill>/templates/<kind>/.plugins/<plugin>/...; no further dot path inside
+        return (parts[1:3] in tuple(('templates', kind) for kind in TEMPLATE_KINDS)
+                and parts[3:4] == ('.plugins',) and len(parts) > 4
+                and not any(name.startswith('.') for name in parts[4:]))
     dotted = [index for index, name in enumerate(parts) if name.startswith('.')]
     if len(dotted) != 1:
         return False
